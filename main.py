@@ -1,8 +1,11 @@
 """Funniest One-Line World Prediction for 2030.
 
-Writes exactly one plain-text prediction (well under the 180-character
-gate) to /output/entry.txt, creating the output directory first so the
-program also runs cleanly outside the grader sandbox.
+Writes exactly one plain-text prediction (125 characters, well under
+the 180-character gate) to /output/entry.txt, creating the output
+directory first so the program also runs cleanly outside the grader
+sandbox. The premise: sleep-tracking mattresses already report how
+well you rest, so by 2030 that data quietly reaches your landlord
+before any rent negotiation begins.
 """
 
 import os
